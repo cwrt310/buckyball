@@ -24,7 +24,7 @@
 	url = https://github.com/DangoSys/mcps.git
 [submodule "stack"]
 	path = stack
-	url = https://github.com/buddy-compiler/buddy-examples
+	url = https://github.com/cwrt310/buddy-examples.git
 	branch = buckyball
 [submodule "examples/prefab/cores/gemmini/thirdparty/gemmini"]
 	path = examples/prefab/harts/gemmini/thirdparty/gemmini
